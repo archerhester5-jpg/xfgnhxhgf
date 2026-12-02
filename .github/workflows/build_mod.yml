@@ -7,15 +7,4 @@ on:
 
 jobs:
   build:
-    name: Build Geode Mod
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v4
-
-      - name: Setup Geode CLI
-        uses: geode-sdk/install-geode-cli@main
-
-      - name: Build Mod Package
-        run: geode build --package
+    uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@main
